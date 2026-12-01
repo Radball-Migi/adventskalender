@@ -122,6 +122,11 @@ function showSurprise(day) {
   document.querySelector("#dialog-day").textContent = `${day}. Dezember ${calendarYear}`;
   document.querySelector("#dialog-title").textContent = surprise.title;
   document.querySelector("#dialog-text").textContent = surprise.text;
+  const dialogImage = document.querySelector("#dialog-image");
+  
+  dialogImage.src = surprise.image;
+  dialogImage.alt = surprise.imageAlt || surprise.title;
+  dialogImage.hidden = false;
 
   const link = document.querySelector("#dialog-link");
   if (surprise.url) {

@@ -312,6 +312,19 @@ footer span:first-child { color: #e36369; }
   animation: fall var(--duration) linear forwards;
 }
 
+.modal-image {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.modal-image[hidden] {
+    display: none;
+}
+
 @keyframes fall {
   to { transform: translate3d(var(--drift), 110vh, 0) rotate(760deg); opacity: .9; }
 }
