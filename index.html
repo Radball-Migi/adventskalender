@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103b2d">
+  <meta name="description" content="Ein interaktiver Adventskalender für GitHub Pages">
+  <title>Mein Adventskalender</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="eyebrow">24 kleine Überraschungen</p>
+    <h1 id="calendar-title">Mein Adventskalender</h1>
+    <p id="calendar-subtitle" class="subtitle">Jeden Tag wartet eine neue Überraschung auf dich.</p>
+    <div class="status" aria-live="polite">
+      <span id="date-status"></span>
+      <span class="status-separator" aria-hidden="true">•</span>
+      <span id="open-status"></span>
+    </div>
+  </header>
+
+  <main>
+    <section id="calendar" class="calendar" aria-label="Adventskalender mit 24 Türchen"></section>
+    <p class="hint">Tipp: Bereits geöffnete Türchen bleiben auf diesem Gerät gespeichert.</p>
+  </main>
+
+  <footer>
+    <p>Mit <span aria-label="Liebe">♥</span> gemacht · <span id="year"></span></p>
+  </footer>
+
+  <dialog id="surprise-dialog" class="dialog" aria-labelledby="dialog-title">
+    <button id="close-dialog" class="close-button" type="button" aria-label="Fenster schließen">×</button>
+    <p id="dialog-day" class="dialog-day"></p>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-text" class="dialog-text"></p>
+    <a id="dialog-link" class="dialog-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Überraschung öffnen</a>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+</body>
+</html>
