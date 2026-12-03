@@ -13,7 +13,7 @@ const CONFIG = {
   surprises: [
     { image: "images/Tuerchen_01.png", imageAlt: "Eigenes Bild für Türchen 1", title: "🎄 Christmas as a Service", text: "Unser Adventskalender startet! Selbstverständlich ohne zusätzliche Lizenzkosten.", url: "" },
     { image: "images/Tuerchen_02.png", imageAlt: "Eigenes Bild für Türchen 2", title: "🔄 Der Klassiker", text: "Neustart ist nicht gleich Neustart. Wir geben die Hoffnung nicht auf.", url: "" },
-    { image: "images/Tuerchen_03.png", imageAlt: "Eigenes Bild für Türchen 3", title: "🎁 Microsoft-Wundertüte", text: "Jeden Tag eine neue Überraschung. Ganz ohne Adventskalender.", url: "" },
+    { image: "images/Tuerchen_03_1.png", imageAlt: "Eigenes Bild für Türchen 3", title: "🎁 Microsoft-Wundertüte", text: "Jeden Tag eine neue Überraschung. Ganz ohne Adventskalender.", url: "" },
     { image: "images/Tuerchen_04.png", imageAlt: "Eigenes Bild für Türchen 4", title: "😴 Replikationspause", text: "Produktives Nichtstun gehört zur IT-Ausbildung.", url: "" },
     { image: "images/Tuerchen_05.png", imageAlt: "Eigenes Bild für Türchen 5", title: "🪑 Layer 8", text: "Nicht jeder Fehler lässt sich mit einem Update beheben.", url: "" },
     { image: "images/Tuerchen_06.png", imageAlt: "Eigenes Bild für Türchen 6", title: "🎅 Lieber Samichlaus", text: "Wir waren dieses Jahr brav. Zumindest gemäss Audit-Log.", url: "" },
